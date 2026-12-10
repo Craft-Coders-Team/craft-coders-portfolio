@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
  <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0830EA,100:000000&height=220&section=header&text=CRAFT%20CODERS&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Turning%20Ideas%20Into%20Digital%20Experiences&descAlignY=58&descSize=16&animation=fadeIn" width="100%"/>
@@ -402,4 +402,3 @@ GOOGLE_SEARCH_CONSOLE_KEY=
 ## License
 
 © CRAFT CODERS. All rights reserved. Replace with the chosen license before publishing.
->>>>>>> origin/amani-engine
